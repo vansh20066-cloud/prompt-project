@@ -62,11 +62,14 @@ export function createApp() {
   // Serve production client build if present
   const distPath = path.resolve(__dirname, '../../client/dist');
   if (fs.existsSync(distPath)) {
+    console.log(`[C4 Server] Serving static client build from ${distPath}`);
     app.use(express.static(distPath));
     app.get('*', (req, res, next) => {
       if (req.path.startsWith('/api')) return next();
       res.sendFile(path.resolve(distPath, 'index.html'));
     });
+  } else {
+    console.warn(`[C4 Server] Warning: client/dist directory not found at ${distPath}`);
   }
 
   // Global centralized error handler
