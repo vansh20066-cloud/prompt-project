@@ -1,0 +1,31 @@
+{
+  "name": "c4-code-review-assistant",
+  "version": "1.0.0",
+  "description": "C4 - Code Review Assistant for Beginner Programmers",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "type": "module",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "server": "npm run start --workspace=server",
+    "server:dev": "npm run dev --workspace=server",
+    "client": "npm run dev --workspace=client",
+    "client:build": "npm run build --workspace=client",
+    "dev": "concurrently -n \"server,client\" -c \"blue,green\" \"npm run server:dev\" \"npm run client\"",
+    "build": "npm run build --workspace=client",
+    "test": "vitest run",
+    "test:server": "vitest run tests/server",
+    "test:client": "vitest run tests/client",
+    "eval": "node tests/evals/runEvals.js"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "concurrently": "^8.2.2",
+    "happy-dom": "^21.0.4",
+    "vitest": "^1.6.0"
+  }
+}

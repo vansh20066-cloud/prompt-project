@@ -1,0 +1,73 @@
+:root {
+  /* Editorial Workshop Palette */
+  --color-canvas: #F5F3ED;
+  --color-canvas-alt: #EFECE3;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #FAF9F6;
+  --color-ink: #202722;
+  --color-ink-muted: #5A645D;
+  --color-ink-faint: #859188;
+
+  /* Accent & Theme */
+  --color-olive: #536A50;
+  --color-olive-dark: #3E513C;
+  --color-olive-light: #6E876B;
+  --color-olive-surface: #F0F4F0;
+
+  /* Borders & Rules */
+  --color-border: #D8D4C8;
+  --color-border-subtle: #E8E5DD;
+  --color-border-focus: #536A50;
+
+  /* Pedagogical Finding Accents */
+  --color-syntax: #A93226;
+  --color-syntax-bg: #FDEDEC;
+  --color-syntax-border: #F5B7B1;
+
+  --color-logic: #B85D19;
+  --color-logic-bg: #FEF9E7;
+  --color-logic-border: #FAD7A0;
+
+  --color-runtime: #7D3C98;
+  --color-runtime-bg: #F4ECF7;
+  --color-runtime-border: #D7BDE2;
+
+  --color-style: #2E7D32;
+  --color-style-bg: #E8F5E9;
+  --color-style-border: #C8E6C9;
+
+  /* Severity Tokens */
+  --badge-high-bg: #FADBD8;
+  --badge-high-text: #78281F;
+  --badge-medium-bg: #FCF3CF;
+  --badge-medium-text: #7D6608;
+  --badge-low-bg: #D4EFDF;
+  --badge-low-text: #196F3D;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Shadows - Minimal & Flat */
+  --shadow-sm: 0 1px 2px rgba(32, 39, 34, 0.05);
+  --shadow-md: 0 4px 12px rgba(32, 39, 34, 0.08);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
