@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "C4 - Code Review Assistant for Beginner Programmers",
   "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "workspaces": [
     "server",
     "client"
@@ -22,10 +25,11 @@
     "eval": "node tests/evals/runEvals.js"
   },
   "devDependencies": {
-    "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.3",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.2",
+    "@vitejs/plugin-react": "^4.3.4",
     "concurrently": "^8.2.2",
-    "happy-dom": "^21.0.4",
-    "vitest": "^1.6.0"
+    "happy-dom": "^20.0.1",
+    "vitest": "^1.6.1"
   }
 }
